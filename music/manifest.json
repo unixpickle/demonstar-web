@@ -1,0 +1,122 @@
+[
+  {
+    "name": "MDS_INTRO",
+    "length": 227556,
+    "hash": 3598640299,
+    "file": "MID_INTRO.ogg"
+  },
+  {
+    "name": "MDS_LOSE",
+    "length": 227556,
+    "hash": 3598640299,
+    "file": "MID_INTRO.ogg"
+  },
+  {
+    "name": "MDS_WIN",
+    "length": 227556,
+    "hash": 3598640299,
+    "file": "MID_INTRO.ogg"
+  },
+  {
+    "name": "MDS_ENDLEV",
+    "length": 241524,
+    "hash": 2631122709,
+    "file": "MID_ENDLEV.ogg"
+  },
+  {
+    "name": "MDS_PHASER",
+    "length": 39820,
+    "hash": 2060024577,
+    "file": "MID_PHASER.ogg"
+  },
+  {
+    "name": "MDS_SLOWRKET",
+    "length": 265608,
+    "hash": 3457919413,
+    "file": "MID_SLOWRKET.ogg"
+  },
+  {
+    "name": "MDS_8GALS",
+    "length": 168200,
+    "hash": 3688248452,
+    "file": "MID_8GALS.ogg"
+  },
+  {
+    "name": "MDS_PHATTY",
+    "length": 137164,
+    "hash": 1746065189,
+    "file": "MID_PHATTY.ogg"
+  },
+  {
+    "name": "MDS_BLIP",
+    "length": 65176,
+    "hash": 4262559576,
+    "file": "MID_BLIP.ogg"
+  },
+  {
+    "name": "MDS_8GALVAMP",
+    "length": 9440,
+    "hash": 452771390,
+    "file": "MID_8GALVAMP.ogg"
+  },
+  {
+    "name": "MDS_SPACEBL",
+    "length": 117492,
+    "hash": 1406244117,
+    "file": "MID_SPACEBL.ogg"
+  },
+  {
+    "name": "MDS_SMACK",
+    "length": 111232,
+    "hash": 1347236735,
+    "file": "MID_SMACK.ogg"
+  },
+  {
+    "name": "MDS_PACE",
+    "length": 124924,
+    "hash": 1731706984,
+    "file": "MID_PACE.ogg"
+  },
+  {
+    "name": "MDS_SIMP",
+    "length": 119972,
+    "hash": 3731033527,
+    "file": "MID_SIMP.ogg"
+  },
+  {
+    "name": "MDS_ASTEROID",
+    "length": 78396,
+    "hash": 4030359627,
+    "file": "MID_ASTEROID.ogg"
+  },
+  {
+    "name": "MDS_DAVIS_C",
+    "length": 138040,
+    "hash": 166428164,
+    "file": "MID_DAVIS_C.ogg"
+  },
+  {
+    "name": "MDS_SPACTOUT",
+    "length": 82628,
+    "hash": 317678731,
+    "file": "MID_SPACTOUT.ogg"
+  },
+  {
+    "name": "MDS_NO_GOOD",
+    "length": 142116,
+    "hash": 261426036,
+    "file": "MID_NO_GOOD.ogg"
+  },
+  {
+    "name": "MDS_WARP",
+    "length": 293660,
+    "hash": 4106816428,
+    "file": "MID_WARP.ogg"
+  },
+  {
+    "name": "MDS_HANGER",
+    "length": 10652,
+    "hash": 1531886579,
+    "file": "MID_HANGER.ogg"
+  }
+]
