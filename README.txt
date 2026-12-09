@@ -12,6 +12,7 @@ You can also touch the playing screen to fly toward your finger; the ship stays 
 The latest touched movement control takes over. Release to stop moving.
 Firing stops in menus and during pause, and resumes automatically when gameplay returns.
 Controls have their own space below the game in portrait and beside it on short landscape screens.
+The full 400-pixel arena width stays visible as you fly from side to side.
 The game scales to fit without stretching or being covered by the controls.
 Keyboard: arrows/WASD move, Space (Alt/X) uses a bomb, P pauses/resumes, Escape opens/closes the menu, Enter selects menu items.
 
