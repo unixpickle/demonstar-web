@@ -1,0 +1,7 @@
+node_modules/
+.openai/*.zip
+*.log
+
+test-output/
+dist/
+web/

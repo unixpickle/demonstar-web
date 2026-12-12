@@ -1,0 +1,77 @@
+[
+  {
+    "file": "DSTAR.HLP",
+    "bytes": 142805,
+    "sha256": "a7f9388f392752b178db320f78635608013cd96775665e8c1ba6056207bb04bc"
+  },
+  {
+    "file": "Game.glb",
+    "bytes": 8514940,
+    "sha256": "867481929e2382d2bf9a55f9c58a59bd85d2833c3039a6a54a8b19e4eab23429"
+  },
+  {
+    "file": "Game3.glb",
+    "bytes": 3121993,
+    "sha256": "9546271d5b3b4ba1988ffd45e11362ca8d7003db483adb199f5b029a1c9472e6"
+  },
+  {
+    "file": "Games.url",
+    "bytes": 76,
+    "sha256": "f17b400fe72dfa65291fc1dd2f628ee339ed4b0d66993b3c2a201c6c8c8ae26c"
+  },
+  {
+    "file": "IFC22.dll",
+    "bytes": 200704,
+    "sha256": "1c371720e18d0e910170ec5e29f7b92c96d1498a0b2ec97b2455d926909d4ed6"
+  },
+  {
+    "file": "Order.url",
+    "bytes": 103,
+    "sha256": "d6c72e43d8acc335d4eddb8a579479bdaa70e9161c12d919ee7312eb8a3c9613"
+  },
+  {
+    "file": "Player1.bmp",
+    "bytes": 1654,
+    "sha256": "59a408ab94ef5ce0dbf52f9894785127b2081a28812e6fa25a3ae0c5add4a0e5"
+  },
+  {
+    "file": "Player2.bmp",
+    "bytes": 1654,
+    "sha256": "2a17b2575a5afd59cb2d97a8ab1d283c09841d637a7bb6e575dcb14645d7cf26"
+  },
+  {
+    "file": "Support.url",
+    "bytes": 87,
+    "sha256": "5edf057fab56b41ab437ed182e93e776e6aaf330951d26899d7755ff14f26aba"
+  },
+  {
+    "file": "demon1.ifr",
+    "bytes": 14883,
+    "sha256": "ef3d268de7c34ac2c7edc0c1478939ddf4b93b50665a94f359fe9a3c0ca81fe5"
+  },
+  {
+    "file": "ds.exe",
+    "bytes": 483328,
+    "sha256": "b96060ea2e834cc572ce20cb930b135aa0237f9d4f72fdf0f057bb0aa25fea12"
+  },
+  {
+    "file": "game1.glb",
+    "bytes": 104696,
+    "sha256": "fc330923b7cfe4aad39792ab22ca674fec54ee949bec91ab8c6e01649fdb303e"
+  },
+  {
+    "file": "music.glb",
+    "bytes": 3452587,
+    "sha256": "a19960a397585b7d09c676c245082e041f9b4c671bb891ec48b9477d225e3aeb"
+  },
+  {
+    "file": "readme.txt",
+    "bytes": 2676,
+    "sha256": "6f0b70997e9c04b98e7a61cd72d312feafdf19ab33d5f129c65b6bf9224ac0e3"
+  },
+  {
+    "file": "sounds.glb",
+    "bytes": 1170126,
+    "sha256": "7107bc6ee9b64944ad5d1c7275b399e1af69195eee34adfd2e75fdddda2d93e9"
+  }
+]

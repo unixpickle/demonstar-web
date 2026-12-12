@@ -1,0 +1,458 @@
+[
+  {
+    "mode": "none",
+    "spawned": 352,
+    "frames": 300,
+    "meanCpuMs": 11.523986666666662,
+    "p95CpuMs": 16.904,
+    "blendPixels": 11525,
+    "blendCalls": 4272,
+    "drawCalls": 612,
+    "audio": {
+      "connected": 0,
+      "playing": 0,
+      "buffers": 13,
+      "nodes": 363,
+      "plays": 121
+    },
+    "matchesState": true,
+    "round": 0
+  },
+  {
+    "mode": "canvas",
+    "spawned": 352,
+    "frames": 300,
+    "meanCpuMs": 9.719303333333336,
+    "p95CpuMs": 13.639,
+    "blendPixels": 11525,
+    "blendCalls": 4272,
+    "drawCalls": 612,
+    "audio": {
+      "connected": 0,
+      "playing": 0,
+      "buffers": 13,
+      "nodes": 363,
+      "plays": 121
+    },
+    "matchesState": true,
+    "round": 0
+  },
+  {
+    "mode": "effects",
+    "spawned": 352,
+    "frames": 300,
+    "meanCpuMs": 5.21978666666667,
+    "p95CpuMs": 8.566,
+    "blendPixels": 10622,
+    "blendCalls": 4068,
+    "drawCalls": 612,
+    "audio": {
+      "connected": 0,
+      "playing": 0,
+      "buffers": 13,
+      "nodes": 363,
+      "plays": 121
+    },
+    "matchesState": true,
+    "round": 0
+  },
+  {
+    "mode": "sprites",
+    "spawned": 352,
+    "frames": 300,
+    "meanCpuMs": 3.384459999999998,
+    "p95CpuMs": 6.197,
+    "blendPixels": 11525,
+    "blendCalls": 4272,
+    "drawCalls": 612,
+    "audio": {
+      "connected": 0,
+      "playing": 0,
+      "buffers": 13,
+      "nodes": 363,
+      "plays": 121
+    },
+    "matchesState": true,
+    "round": 0
+  },
+  {
+    "mode": "blend",
+    "spawned": 352,
+    "frames": 300,
+    "meanCpuMs": 10.67574,
+    "p95CpuMs": 14.681,
+    "blendPixels": 11525,
+    "blendCalls": 4272,
+    "drawCalls": 612,
+    "audio": {
+      "connected": 0,
+      "playing": 0,
+      "buffers": 13,
+      "nodes": 363,
+      "plays": 121
+    },
+    "matchesState": true,
+    "round": 0
+  },
+  {
+    "mode": "audio",
+    "spawned": 352,
+    "frames": 300,
+    "meanCpuMs": 10.735163333333329,
+    "p95CpuMs": 13.635,
+    "blendPixels": 11525,
+    "blendCalls": 4272,
+    "drawCalls": 612,
+    "audio": {
+      "connected": 0,
+      "playing": 0,
+      "buffers": 0,
+      "nodes": 0,
+      "plays": 0
+    },
+    "matchesState": true,
+    "round": 0
+  },
+  {
+    "mode": "opaque",
+    "spawned": 352,
+    "frames": 300,
+    "meanCpuMs": 10.987356666666678,
+    "p95CpuMs": 15.798,
+    "blendPixels": 11525,
+    "blendCalls": 4272,
+    "drawCalls": 612,
+    "audio": {
+      "connected": 0,
+      "playing": 0,
+      "buffers": 13,
+      "nodes": 363,
+      "plays": 121
+    },
+    "matchesState": true,
+    "round": 0
+  },
+  {
+    "mode": "optimized",
+    "spawned": 352,
+    "frames": 300,
+    "meanCpuMs": 4.298713333333335,
+    "p95CpuMs": 8.452,
+    "blendPixels": 11525,
+    "blendCalls": 4272,
+    "drawCalls": 612,
+    "audio": {
+      "connected": 0,
+      "playing": 0,
+      "buffers": 13,
+      "nodes": 363,
+      "plays": 121
+    },
+    "matchesState": true,
+    "round": 0
+  },
+  {
+    "mode": "optimized",
+    "spawned": 352,
+    "frames": 300,
+    "meanCpuMs": 4.116493333333332,
+    "p95CpuMs": 7.398,
+    "blendPixels": 11525,
+    "blendCalls": 4272,
+    "drawCalls": 612,
+    "audio": {
+      "connected": 0,
+      "playing": 0,
+      "buffers": 13,
+      "nodes": 363,
+      "plays": 121
+    },
+    "matchesState": true,
+    "round": 1
+  },
+  {
+    "mode": "opaque",
+    "spawned": 352,
+    "frames": 300,
+    "meanCpuMs": 10.92518,
+    "p95CpuMs": 14.475,
+    "blendPixels": 11525,
+    "blendCalls": 4272,
+    "drawCalls": 612,
+    "audio": {
+      "connected": 0,
+      "playing": 0,
+      "buffers": 13,
+      "nodes": 363,
+      "plays": 121
+    },
+    "matchesState": true,
+    "round": 1
+  },
+  {
+    "mode": "audio",
+    "spawned": 352,
+    "frames": 300,
+    "meanCpuMs": 11.014606666666662,
+    "p95CpuMs": 15.227,
+    "blendPixels": 11525,
+    "blendCalls": 4272,
+    "drawCalls": 612,
+    "audio": {
+      "connected": 0,
+      "playing": 0,
+      "buffers": 0,
+      "nodes": 0,
+      "plays": 0
+    },
+    "matchesState": true,
+    "round": 1
+  },
+  {
+    "mode": "blend",
+    "spawned": 352,
+    "frames": 300,
+    "meanCpuMs": 10.836786666666672,
+    "p95CpuMs": 14.22,
+    "blendPixels": 11525,
+    "blendCalls": 4272,
+    "drawCalls": 612,
+    "audio": {
+      "connected": 0,
+      "playing": 0,
+      "buffers": 13,
+      "nodes": 363,
+      "plays": 121
+    },
+    "matchesState": true,
+    "round": 1
+  },
+  {
+    "mode": "sprites",
+    "spawned": 352,
+    "frames": 300,
+    "meanCpuMs": 3.683566666666668,
+    "p95CpuMs": 6.478,
+    "blendPixels": 11525,
+    "blendCalls": 4272,
+    "drawCalls": 612,
+    "audio": {
+      "connected": 0,
+      "playing": 0,
+      "buffers": 13,
+      "nodes": 363,
+      "plays": 121
+    },
+    "matchesState": true,
+    "round": 1
+  },
+  {
+    "mode": "effects",
+    "spawned": 352,
+    "frames": 300,
+    "meanCpuMs": 5.104603333333335,
+    "p95CpuMs": 8.245,
+    "blendPixels": 10622,
+    "blendCalls": 4068,
+    "drawCalls": 612,
+    "audio": {
+      "connected": 0,
+      "playing": 0,
+      "buffers": 13,
+      "nodes": 363,
+      "plays": 121
+    },
+    "matchesState": true,
+    "round": 1
+  },
+  {
+    "mode": "canvas",
+    "spawned": 352,
+    "frames": 300,
+    "meanCpuMs": 9.454086666666669,
+    "p95CpuMs": 12.341,
+    "blendPixels": 11525,
+    "blendCalls": 4272,
+    "drawCalls": 612,
+    "audio": {
+      "connected": 0,
+      "playing": 0,
+      "buffers": 13,
+      "nodes": 363,
+      "plays": 121
+    },
+    "matchesState": true,
+    "round": 1
+  },
+  {
+    "mode": "none",
+    "spawned": 352,
+    "frames": 300,
+    "meanCpuMs": 11.014816666666665,
+    "p95CpuMs": 14.881,
+    "blendPixels": 11525,
+    "blendCalls": 4272,
+    "drawCalls": 612,
+    "audio": {
+      "connected": 0,
+      "playing": 0,
+      "buffers": 13,
+      "nodes": 363,
+      "plays": 121
+    },
+    "matchesState": true,
+    "round": 1
+  },
+  {
+    "mode": "none",
+    "spawned": 352,
+    "frames": 300,
+    "meanCpuMs": 10.812280000000001,
+    "p95CpuMs": 15.491,
+    "blendPixels": 11525,
+    "blendCalls": 4272,
+    "drawCalls": 612,
+    "audio": {
+      "connected": 0,
+      "playing": 0,
+      "buffers": 13,
+      "nodes": 363,
+      "plays": 121
+    },
+    "matchesState": true,
+    "round": 2
+  },
+  {
+    "mode": "canvas",
+    "spawned": 352,
+    "frames": 300,
+    "meanCpuMs": 9.12382,
+    "p95CpuMs": 11.879,
+    "blendPixels": 11525,
+    "blendCalls": 4272,
+    "drawCalls": 612,
+    "audio": {
+      "connected": 0,
+      "playing": 0,
+      "buffers": 13,
+      "nodes": 363,
+      "plays": 121
+    },
+    "matchesState": true,
+    "round": 2
+  },
+  {
+    "mode": "effects",
+    "spawned": 352,
+    "frames": 300,
+    "meanCpuMs": 5.202663333333334,
+    "p95CpuMs": 7.958,
+    "blendPixels": 10622,
+    "blendCalls": 4068,
+    "drawCalls": 612,
+    "audio": {
+      "connected": 0,
+      "playing": 0,
+      "buffers": 13,
+      "nodes": 363,
+      "plays": 121
+    },
+    "matchesState": true,
+    "round": 2
+  },
+  {
+    "mode": "sprites",
+    "spawned": 352,
+    "frames": 300,
+    "meanCpuMs": 3.5889066666666682,
+    "p95CpuMs": 7.481,
+    "blendPixels": 11525,
+    "blendCalls": 4272,
+    "drawCalls": 612,
+    "audio": {
+      "connected": 0,
+      "playing": 0,
+      "buffers": 13,
+      "nodes": 363,
+      "plays": 121
+    },
+    "matchesState": true,
+    "round": 2
+  },
+  {
+    "mode": "blend",
+    "spawned": 352,
+    "frames": 300,
+    "meanCpuMs": 10.907633333333328,
+    "p95CpuMs": 15.421,
+    "blendPixels": 11525,
+    "blendCalls": 4272,
+    "drawCalls": 612,
+    "audio": {
+      "connected": 0,
+      "playing": 0,
+      "buffers": 13,
+      "nodes": 363,
+      "plays": 121
+    },
+    "matchesState": true,
+    "round": 2
+  },
+  {
+    "mode": "audio",
+    "spawned": 352,
+    "frames": 300,
+    "meanCpuMs": 10.431516666666674,
+    "p95CpuMs": 13.418,
+    "blendPixels": 11525,
+    "blendCalls": 4272,
+    "drawCalls": 612,
+    "audio": {
+      "connected": 0,
+      "playing": 0,
+      "buffers": 0,
+      "nodes": 0,
+      "plays": 0
+    },
+    "matchesState": true,
+    "round": 2
+  },
+  {
+    "mode": "opaque",
+    "spawned": 352,
+    "frames": 300,
+    "meanCpuMs": 10.708563333333334,
+    "p95CpuMs": 15.361,
+    "blendPixels": 11525,
+    "blendCalls": 4272,
+    "drawCalls": 612,
+    "audio": {
+      "connected": 0,
+      "playing": 0,
+      "buffers": 13,
+      "nodes": 363,
+      "plays": 121
+    },
+    "matchesState": true,
+    "round": 2
+  },
+  {
+    "mode": "optimized",
+    "spawned": 352,
+    "frames": 300,
+    "meanCpuMs": 4.065873333333334,
+    "p95CpuMs": 7.946,
+    "blendPixels": 11525,
+    "blendCalls": 4272,
+    "drawCalls": 612,
+    "audio": {
+      "connected": 0,
+      "playing": 0,
+      "buffers": 13,
+      "nodes": 363,
+      "plays": 121
+    },
+    "matchesState": true,
+    "round": 2
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "mode": "baseline",
+    "scene": "combat",
+    "burstMeanCpuMs": 2.4630666666666667,
+    "burstP95CpuMs": 4.324,
+    "deathFrame": 2000,
+    "frames": 240,
+    "meanCpuMs": 2.726979166666667,
+    "p95CpuMs": 4.795,
+    "maxCpuMs": 7.137,
+    "round": 0,
+    "matchesState": true,
+    "matchesPixels": true
+  },
+  {
+    "mode": "x86-effects",
+    "scene": "combat",
+    "burstMeanCpuMs": 2.5856666666666666,
+    "burstP95CpuMs": 5.43,
+    "deathFrame": 2000,
+    "frames": 240,
+    "meanCpuMs": 2.830966666666667,
+    "p95CpuMs": 4.949,
+    "maxCpuMs": 6.371,
+    "round": 0,
+    "matchesState": true,
+    "matchesPixels": true
+  },
+  {
+    "mode": "x86-motion",
+    "scene": "combat",
+    "burstMeanCpuMs": 2.0866499999999997,
+    "burstP95CpuMs": 4.419,
+    "deathFrame": 2000,
+    "frames": 240,
+    "meanCpuMs": 2.0487416666666673,
+    "p95CpuMs": 3.55,
+    "maxCpuMs": 6.99,
+    "round": 0,
+    "matchesState": true,
+    "matchesPixels": true
+  },
+  {
+    "mode": "optimized",
+    "scene": "combat",
+    "burstMeanCpuMs": 1.9240000000000002,
+    "burstP95CpuMs": 3.061,
+    "deathFrame": 2000,
+    "frames": 240,
+    "meanCpuMs": 2.1413708333333332,
+    "p95CpuMs": 3.445,
+    "maxCpuMs": 7.453,
+    "round": 0,
+    "matchesState": true,
+    "matchesPixels": true
+  }
+]

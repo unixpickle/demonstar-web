@@ -1,0 +1,35 @@
+<!doctype html><html><head><meta charset="UTF-8"><title>DemonStar responsive layout check</title><style>
+body{margin:16px;background:#273241;font:16px system-ui;color:white}nav{display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap}button{padding:8px}iframe{border:1px solid #8297b1;display:block}#result{white-space:pre-wrap}
+</style></head><body><nav id="sizes"></nav><p id="result">Loading…</p><iframe title="Game layout preview"></iframe><script type="module">
+// Use the actual shipping HTML/CSS without booting six simultaneous emulators.
+// A real game screenshot fills the canvas at its native 400 x 400 resolution.
+const sizes=[[390,844],[412,780],[320,568],[600,500],[844,390],[568,320],[1024,768]];
+const frame=document.querySelector('iframe'),result=document.querySelector('#result');
+const html=await fetch('/index.html').then(r=>r.text());
+let width=390,height=844;
+function size(w,h){width=w;height=h;frame.style.width=w+'px';frame.style.height=h+'px';requestAnimationFrame(check)}
+function check(){
+ const doc=frame.contentDocument;if(!doc?.querySelector('#game'))return;
+ const game=doc.querySelector('#game').getBoundingClientRect(),touch=doc.querySelector('#touch');
+ const buttons=[...touch.querySelectorAll('button,#stick')].filter(b=>b.getBoundingClientRect().width>0);
+ const intersects=(a,b)=>Math.min(a.right,b.right)>Math.max(a.left,b.left)&&Math.min(a.bottom,b.bottom)>Math.max(a.top,b.top);
+ const overlap=buttons.some(b=>intersects(game,b.getBoundingClientRect()));
+ const joystick=doc.querySelector('#stick').getBoundingClientRect(),actions=doc.querySelector('.actions').getBoundingClientRect();
+ const order=joystick.width===0||actions.right<=joystick.left;
+ const outside=buttons.some(b=>{const r=b.getBoundingClientRect();return r.x<0||r.y<0||r.right>width+.5||r.bottom>height+.5});
+ const viewport=game.width>0&&game.height>0&&game.x>=0&&game.y>=0&&game.right<=width+.5&&game.bottom<=height+.5;
+ result.textContent=`${width} × ${height}: ${!overlap&&!outside&&viewport&&order?'PASS':'FAIL'} — ${buttons.length} visible controls; overlap=${overlap}; controls outside viewport=${outside}; game fits=${viewport}; joystick on right=${order}.`;
+}
+frame.onload=()=>{
+ const doc=frame.contentDocument;doc.querySelector('#cover').hidden=true;doc.querySelector('#touch').inert=false;
+ doc.querySelector('#touch-pause').disabled=false;
+ const canvas=doc.querySelector('canvas');canvas.width=400;canvas.height=400;
+ // Reproduce runtime inline sizing: stylesheet must still contain the canvas.
+ canvas.style.width='640px';canvas.style.height='800px';
+ const image=new Image();image.onload=()=>canvas.getContext('2d').drawImage(image,0,0,400,400);image.src='/assets/levels/level-1.png';
+ check();
+};
+frame.srcdoc=html.replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi,'');
+for(const [w,h]of sizes){const b=document.createElement('button');b.textContent=`${w} × ${h}`;b.onclick=()=>size(w,h);document.querySelector('nav').append(b)}
+size(width,height);
+</script></body></html>

@@ -1,0 +1,34 @@
+{
+  "name": "demonstar-browser",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "test": "node --import tsx tests/gameplay.mjs",
+    "test:verify": "VERIFY=1 node --import tsx tests/gameplay.mjs",
+    "test:extended": "EXTENDED=1 VERIFY=1 node --import tsx tests/gameplay.mjs",
+    "test:controls": "node --import tsx tests/mobile-controls.mjs",
+    "test:sound": "node --import tsx tests/sound-lifecycle.mjs",
+    "test:soak": "SOAK=240 AUDIO=1 node --import tsx tests/gameplay.mjs",
+    "test:render": "node --import tsx tests/frame-buffer.mjs",
+    "test:graphics": "node --import tsx tests/dc-lifecycle.mjs",
+    "test:sprites": "node --import tsx tests/sparse-sprite.mjs",
+    "bench:explosions": "node tests/run-ablations.mjs",
+    "test:boss-spans": "node --import tsx tests/boss-spans.mjs",
+    "bench:boss": "node tests/run-boss-benchmark.mjs",
+    "test:effects": "node --import tsx tests/effect-sprite.mjs",
+    "test:motion": "node --import tsx tests/actor-motion.mjs",
+    "test:start": "node --import tsx tests/start-game.mjs",
+    "test:bomb": "node --import tsx tests/bomb.mjs"
+  },
+  "dependencies": {
+    "fflate": "^0.8.2"
+  },
+  "devDependencies": {
+    "vite": "^8.0.16",
+    "typescript": "^6.0.3",
+    "tsx": "^4.23.15",
+    "@napi-rs/canvas": "^0.1.80"
+  }
+}
