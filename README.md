@@ -20,7 +20,7 @@ Open the local URL printed by Vite. **Start game** begins on level 1. **Choose l
 - Escape / Menu: original game menu. Arrows and Enter select menu items.
 - P / Pause: pause. Browser Fullscreen enlarges the game without changing its native video mode.
 - Touch controls: hold the playing screen to fly toward your finger with a gap below the ship; drag to change the destination and release to stop. Or drag the joystick on the right from its center; it supports diagonals with immediate input. The latest movement control takes over. On the left are Pause/Resume and a large Bomb button. Shooting is automatic during gameplay and resumes after menus, pausing, or returning to the app. Controls occupy their own space below the game in portrait and beside it on short landscape screens.
-- Sound toggles browser audio. Native file saves and registry settings use this browser's local storage.
+- Sound toggles browser audio. Game saves and settings stay in memory until you reload or close the page.
 
 A desktop keyboard is recommended. Touch controls are provided but have not been tested on physical phones.
 
@@ -77,7 +77,7 @@ The canvas-based integration test boots the original executable, starts a player
 - `src/lib/emu/`: JavaScript CPU, PE loader, and Windows API implementation based on RetroTick.
 - `src/lib/emu/win32/dsound.ts`: browser Web Audio implementation of DirectSound PCM buffers.
 - `src/music.ts`: original music requests mapped to rendered versions of the original MIDI scores.
-- `src/input.ts`, `src/dialogs.ts`, `src/persistence.ts`: browser input, native dialog controls, and storage.
+- `src/input.ts` and `src/dialogs.ts` handle browser input and native dialog controls.
 - `tools/render_music.py`: original MIDI score rendering via FluidSynth and ffmpeg.
 - `public/game/`: unmodified files extracted from the uploaded installer.
 - `REVERSE_ENGINEERING.md`: recovered formats, addresses, and implementation notes.

@@ -4,7 +4,6 @@ import { createKeyRouter } from './control-state';
 import { installMobileControls } from './mobile-controls';
 import { installScreenSteering } from './screen-steering';
 import { showNativeDialog } from './dialogs';
-import { installPersistence } from './persistence';
 import { sendKey } from './input';
 import { installMusic } from './music';
 import { Emulator } from './lib/emu/emulator';
@@ -58,15 +57,6 @@ console.log = (...a: any[]) => {
 (window as any).gameTrace = trace;
 emu.registryStore = new RegistryStore();
 emu.profileStore = new ProfileStore();
-try {
-  const r = localStorage.getItem('demonstar-registry');
-  if (r) emu.registryStore.deserialize(JSON.parse(r));
-} catch {}
-emu.registryStore.onChange = () => {
-  try {
-    localStorage.setItem('demonstar-registry', JSON.stringify(emu.registryStore!.serialize()));
-  } catch {}
-};
 emu.screenWidth = 640;
 emu.screenHeight = 480;
 emu.exeName = 'ds.exe';
@@ -176,7 +166,6 @@ async function bootGame(startingLevel: number) {
       emu.fs.virtualFiles.push({ name, size: data.byteLength });
       emu.fs.virtualFileCache.set(name.toUpperCase(), data);
     }
-    installPersistence(emu);
     registerCompatibility(emu);
     const executable = files[0][1];
     await emu.load(executable, parsePE(executable), canvas);
