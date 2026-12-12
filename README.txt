@@ -5,7 +5,7 @@ index.html belongs at the site root or in a subdirectory. No backend or build st
 For local play, run: python -m http.server 8000
 Then open http://localhost:8000. Opening index.html through file:// is not supported.
 
-Tap Start game to begin. Shooting is automatic throughout gameplay.
+Tap Start game to begin on level 1, or tap Choose level and select a thumbnail to start on any of the six shareware levels. Shooting is automatic throughout gameplay.
 On the right: hold the joystick center and drag to move in any direction.
 On the left: Pause/Resume and a large Bomb button.
 You can also touch the playing screen to fly toward your finger; the ship stays above it.
