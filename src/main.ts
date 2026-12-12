@@ -188,7 +188,7 @@ async function bootGame(startingLevel: number) {
         $('cover').hidden = true;
         $('touch').inert = false;
         ($('new') as HTMLButtonElement).disabled = false;
-        ($('pause') as HTMLButtonElement).disabled = false;
+        ($('enter') as HTMLButtonElement).disabled = false;
         ($('touch-pause') as HTMLButtonElement).disabled = false;
         status('Touch screen or joystick to steer · Auto fire');
         canvas.focus();
@@ -212,8 +212,12 @@ async function bootGame(startingLevel: number) {
 const input = createKeyRouter((vk, down) => {
   if (loaded) sendKey(emu, vk, down);
 });
-function key(vk: number, down: boolean) {
-  if (loaded) input.set('host:' + vk, down ? [vk] : []);
+function tapKey(vk: number, duration = 120) {
+  if (!loaded) return;
+  const source = 'host:' + vk;
+  input.set(source, [vk]);
+  setTimeout(() => input.set(source, []), duration);
+  canvas.focus();
 }
 const canPlay = () =>
   loaded &&
@@ -240,15 +244,13 @@ function releaseControls() {
 function setPaused(value: boolean) {
   if (paused === value) return;
   paused = value;
-  for (const id of ['pause', 'touch-pause']) $(id).textContent = paused ? 'Resume' : 'Pause';
+  $('touch-pause').textContent = paused ? 'Resume' : 'Pause';
 }
 function togglePause() {
   if (!loaded || !playing) return;
   releaseControls();
   setPaused(!paused);
-  key(80, true);
-  setTimeout(() => key(80, false), 80);
-  canvas.focus();
+  tapKey(80, 80);
 }
 const vkMap: Record<string, number> = {
   ArrowUp: 38,
@@ -308,7 +310,7 @@ $('new').onclick = () => {
   status('Touch screen or joystick to steer · Auto fire');
   canvas.focus();
 };
-$('pause').onclick = togglePause;
+$('enter').onclick = () => tapKey(vkMap.Enter);
 $('touch-pause').onclick = togglePause;
 $('sound').onclick = () => {
   muted = !muted;
@@ -323,9 +325,7 @@ $('full').onclick = () => {
 };
 $('menu').onclick = () => {
   releaseControls();
-  key(27, true);
-  setTimeout(() => key(27, false), 120);
-  canvas.focus();
+  tapKey(vkMap.Escape);
 };
 $('help').onclick = () => {
   releaseControls();
